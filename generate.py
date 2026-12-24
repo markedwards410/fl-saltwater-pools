@@ -119,7 +119,7 @@ def layout(path, title, description, body):
   <div class="wrap">
     <p class="footer-brand">{SITE_NAME}</p>
     <p class="footer-disclaimer">Florida Saltwater Pools is an independent informational directory and is <strong>not affiliated with or endorsed by</strong> Hayward, Pentair, Jandy, CircuPool, or the Florida Department of Business and Professional Regulation (DBPR). Listings describe what each company publicly states on its own website as of {UPDATED}. Always verify a contractor's license on the <a href="{DBPR}" target="_blank" rel="noopener noreferrer">official Florida DBPR license search</a>.</p>
-    <p><a href="/counties/">All 67 counties</a> · <a href="/guides/">Florida saltwater guides</a> · <a href="/#list-your-business">List your business free</a> · <a href="mailto:{CONTACT}">{CONTACT}</a></p>
+    <p class="sister-footer"><a href="/counties/">All 67 counties</a> · <a href="/guides/">Florida saltwater guides</a> · <a href="https://floridapoolcagedirectory.com/" rel="noopener">Need pool cage rescreening or repair? Visit Florida Pool Cage Directory</a> · <a href="/#list-your-business">List your business free</a> · <a href="mailto:{CONTACT}">{CONTACT}</a></p>
     <p class="footer-legal"><a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms &amp; Disclaimer</a> · <a href="/disclosure/">Affiliate &amp; Sponsorship Disclosure</a> · <a href="{REPO}" rel="noopener">Source on GitHub</a></p>
   </div>
 </footer>
@@ -709,6 +709,8 @@ fieldset.two{grid-template-columns:1fr}
 .site-footer{background:var(--navy);color:#d6ecf3;padding:30px 0;margin-top:20px;font-size:.92rem}
 .site-footer a{color:#ffe08a}.footer-brand{font-weight:800;color:#fff;font-size:1.05rem;margin:0 0 6px}
 .footer-legal{margin-top:4px}
+.sister-footer{margin:6px 0}
+.sister-footer a{font-weight:700}
 [hidden]{display:none!important}
 """
 

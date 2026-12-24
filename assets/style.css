@@ -109,4 +109,6 @@ fieldset.two{grid-template-columns:1fr}
 .site-footer{background:var(--navy);color:#d6ecf3;padding:30px 0;margin-top:20px;font-size:.92rem}
 .site-footer a{color:#ffe08a}.footer-brand{font-weight:800;color:#fff;font-size:1.05rem;margin:0 0 6px}
 .footer-legal{margin-top:4px}
+.sister-footer{margin:6px 0}
+.sister-footer a{font-weight:700}
 [hidden]{display:none!important}
