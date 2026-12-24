@@ -1,0 +1,749 @@
+{
+ "last_verified": "December 24, 2026",
+ "listings": [
+  {
+   "name": "Positive Pool Service",
+   "url": "https://positivepoolservices.com/",
+   "city": "Tampa",
+   "county": "hillsborough",
+   "phone": "(813) 677-4232",
+   "services": [
+    "Chlorine-to-saltwater conversion",
+    "Pool service & repair"
+   ],
+   "summary": "Tampa pool company serving the area for nearly five decades. Its saltwater conversion page walks Tampa homeowners through converting a chlorine pool to salt.",
+   "source": "https://positivepoolservices.com/chlorine-to-saltwater-conversion/"
+  },
+  {
+   "name": "Viking Pool Service",
+   "url": "https://vikingpoolservice.com/",
+   "city": "Tampa",
+   "county": "hillsborough",
+   "phone": "(813) 390-1700",
+   "services": [
+    "Salt system installation",
+    "Weekly pool service",
+    "Pool repair"
+   ],
+   "summary": "Tampa Bay pool repair, maintenance, and chemical service company with a dedicated salt systems page about converting to saltwater chlorination.",
+   "source": "https://vikingpoolservice.com/salt-systems/"
+  },
+  {
+   "name": "Pool Troopers (Brandon)",
+   "url": "https://pooltroopers.com/locations/brandon-fl-pool-service/",
+   "city": "Brandon",
+   "county": "hillsborough",
+   "phone": "813-681-9673",
+   "license": "CPC1458925",
+   "services": [
+    "Weekly pool service",
+    "Salt-based system chemical service",
+    "Pool repair"
+   ],
+   "summary": "Licensed pool service and repair for Brandon and Hillsborough County. Says its techs handle chemical service for both chlorine and salt-based systems.",
+   "source": "https://pooltroopers.com/locations/brandon-fl-pool-service/"
+  },
+  {
+   "name": "LIV Pools",
+   "url": "https://livpools.com/",
+   "city": "Largo",
+   "county": "pinellas",
+   "phone": "(813) 940-8421",
+   "services": [
+    "Salt water system installation & conversion",
+    "UV/ozone sanitation",
+    "Custom pool building"
+   ],
+   "summary": "Tampa Bay pool builder based in Largo that installs and converts Hayward AquaRite salt systems, serving Pinellas and Hillsborough.",
+   "source": "https://livpools.com/services/sanitation"
+  },
+  {
+   "name": "Aqua Wizard Pool Service",
+   "url": "https://aquawizardpoolservice.com/",
+   "city": "St. Petersburg area",
+   "county": "pinellas",
+   "phone": "(727) 906-6276",
+   "services": [
+    "Salt system repair",
+    "Salt water pool maintenance",
+    "Pool cleaning"
+   ],
+   "summary": "Pool cleaning and maintenance company serving St. Petersburg, Pinellas County, Palm Harbor, Largo, and Clearwater, with salt system repair and salt water pool maintenance pages.",
+   "source": "https://aquawizardpoolservice.com/salt-system-repair/"
+  },
+  {
+   "name": "Manny the Pool Man",
+   "url": "https://www.mannythepoolman.com/",
+   "city": "Clearwater",
+   "county": "pinellas",
+   "services": [
+    "Saltwater pool service",
+    "Salt cell cleaning & descaling"
+   ],
+   "summary": "Clearwater saltwater pool service that describes itself around salt cell expertise, including descaling cells in Florida's hard water.",
+   "source": "https://www.mannythepoolman.com/saltwater-pool-service"
+  },
+  {
+   "name": "Dog Days Pools",
+   "url": "https://www.dogdayspools.com/",
+   "city": "Clearwater",
+   "county": "pinellas",
+   "phone": "(727) 205-0566",
+   "license": "CPC1460480",
+   "services": [
+    "Salt system cell cleaning & replacement",
+    "Pool repair"
+   ],
+   "summary": "Licensed Florida pool contractor based in Clearwater. Its repair page lists salt system cell cleaning, replacement, and error diagnosis.",
+   "source": "https://www.dogdayspools.com/pool-repairs"
+  },
+  {
+   "name": "Galaxy Pool Services",
+   "url": "https://galaxypoolservices.com/",
+   "city": "Palm Harbor",
+   "county": "pinellas",
+   "phone": "727-776-7597",
+   "services": [
+    "Saltwater pool conversion",
+    "Weekly pool service",
+    "Equipment repair"
+   ],
+   "summary": "Palm Harbor pool cleaning and repair company offering saltwater pool conversion across North Pinellas and West Pasco.",
+   "source": "https://galaxypoolservices.com/"
+  },
+  {
+   "name": "Calta's Clear Pools",
+   "url": "https://www.caltasclearpools.com/",
+   "city": "Wesley Chapel",
+   "county": "pasco",
+   "phone": "(813) 545-8541",
+   "services": [
+    "Salt water pool cleaning",
+    "Pool maintenance"
+   ],
+   "summary": "Wesley Chapel pool cleaning company with a dedicated salt water pool cleaning service page for Wesley Chapel.",
+   "source": "https://www.caltasclearpools.com/salt-water-pool-cleaning-wesley-chapel-fl"
+  },
+  {
+   "name": "BlueSway Pools",
+   "url": "https://blueswaypools.com/",
+   "city": "Pasco County",
+   "county": "pasco",
+   "services": [
+    "Weekly pool service",
+    "Saltwater pool care"
+   ],
+   "summary": "Pasco County weekly pool cleaning and maintenance serving Wesley Chapel, Land O' Lakes, Zephyrhills, Odessa, and Dade City. Answers yes to working with saltwater pools.",
+   "source": "https://blueswaypools.com/pasco-county"
+  },
+  {
+   "name": "Naturally Pure Water Systems",
+   "url": "https://naturallypurewatersystems.com/",
+   "city": "Trinity / New Port Richey",
+   "county": "pasco",
+   "phone": "727-372-0497",
+   "services": [
+    "Salt chlorinator installation",
+    "Pool service"
+   ],
+   "summary": "Licensed pool service company serving Trinity, Odessa, New Port Richey, and Greater Tampa Bay; lists salt chlorinators among its pool equipment services.",
+   "source": "https://naturallypurewatersystems.com/pool-services/"
+  },
+  {
+   "name": "Signet Pool",
+   "url": "https://signetpool.com/",
+   "city": "Sarasota",
+   "county": "sarasota",
+   "phone": "941-378-2478",
+   "services": [
+    "Saltwater pool installation",
+    "Pool service"
+   ],
+   "summary": "Sarasota pool company with 40+ years in business offering saltwater pool installation in Sarasota.",
+   "source": "https://signetpool.com/saltwater-pool-installation-sarasota-fl"
+  },
+  {
+   "name": "On-Time Pool Service",
+   "url": "https://ontimepoolservice.com/",
+   "city": "Sarasota",
+   "county": "sarasota",
+   "phone": "941-224-0404",
+   "services": [
+    "Weekly maintenance",
+    "Salt chlorinator service",
+    "Repair & renovation"
+   ],
+   "summary": "Sarasota pool cleaning, repair, and renovation company serving Sarasota since 2004; lists salt chlorinator service among its equipment repairs.",
+   "source": "https://ontimepoolservice.com/pool-service-sarasota-fl/"
+  },
+  {
+   "name": "South West Pools",
+   "url": "https://swpoolsfl.com/",
+   "city": "Venice",
+   "county": "sarasota",
+   "phone": "(941) 484-2339",
+   "services": [
+    "Salt system repair",
+    "Salt system installation"
+   ],
+   "summary": "Southwest Florida pool company with locations in Venice and Cape Coral, offering salt system repair and installation for Venice, Cape Coral, and nearby communities.",
+   "source": "https://swpoolsfl.com/repair-installation/salt-system-repair-and-installation/",
+   "also": [
+    "lee"
+   ]
+  },
+  {
+   "name": "Dominick Pool Solutions",
+   "url": "https://jakedompools.com/",
+   "city": "Bradenton",
+   "county": "manatee",
+   "phone": "(941) 730-9622",
+   "services": [
+    "Weekly pool service",
+    "Salt cell cleaning & care"
+   ],
+   "summary": "Bradenton weekly cleaning and chemical service across Bradenton, Lakewood Ranch, and Manatee County; lists salt cell cleaning and salt cell care.",
+   "source": "https://jakedompools.com/"
+  },
+  {
+   "name": "Pool Creations",
+   "url": "https://poolcreationsfl.com/",
+   "city": "Bradenton",
+   "county": "manatee",
+   "phone": "(941) 366-6000",
+   "services": [
+    "Custom pool building",
+    "Salt chlorine generator installation"
+   ],
+   "summary": "Custom pool builder for Bradenton and Manatee County since 2013 (also serving Sarasota and Charlotte); lists salt chlorine generators among installed equipment.",
+   "source": "https://poolcreationsfl.com/bradenton-pool-builder"
+  },
+  {
+   "name": "Clear Ripples Pool Service",
+   "url": "https://www.clearripplespools.com/",
+   "city": "Winter Park",
+   "county": "orange",
+   "phone": "(407) 617-2515",
+   "services": [
+    "Salt water pool service",
+    "Chlorine generator & cell maintenance"
+   ],
+   "summary": "Winter Park pool service with a dedicated salt water pool service and cell maintenance page for Central Florida salt pools.",
+   "source": "https://www.clearripplespools.com/salt-water-pool-service"
+  },
+  {
+   "name": "Atlantis Pools",
+   "url": "https://atlantis-pools.com/",
+   "city": "Orlando area",
+   "county": "orange",
+   "phone": "(407) 380-0605",
+   "license": "CPC1459372",
+   "services": [
+    "Salt chlorine generator installation",
+    "Equipment upgrades",
+    "Renovation"
+   ],
+   "summary": "State certified pool and spa contractor installing salt chlorine generators across Orlando, Kissimmee, St. Cloud, and Osceola, Orange, and Polk counties.",
+   "source": "https://atlantis-pools.com/Services/equipment-automation-salt-chlorine-generators/",
+   "also": [
+    "osceola"
+   ]
+  },
+  {
+   "name": "Swim 'N Fun",
+   "url": "https://swimnfun.com/",
+   "city": "Casselberry",
+   "county": "seminole",
+   "phone": "407-699-5588",
+   "services": [
+    "Salt system repair",
+    "Pool service"
+   ],
+   "summary": "Casselberry pool company offering salt system repair across Central Florida, including Orlando, Winter Park, Altamonte Springs, Sanford, Oviedo, and Lake Mary.",
+   "source": "https://swimnfun.com/blog/salt-system-repair-orlando-restore-chlorine-output"
+  },
+  {
+   "name": "Clarity Pools",
+   "url": "https://claritypoolsfl.com/",
+   "city": "Lake Mary",
+   "county": "seminole",
+   "phone": "(407) 225-8262",
+   "services": [
+    "Weekly pool cleaning",
+    "Salt system repair",
+    "Pool salt system installation"
+   ],
+   "summary": "Lake Mary pool and spa cleaning company with 20 years in business; lists pump, filter, heater, and salt system repairs, and has a salt system installation and repair page.",
+   "source": "https://claritypoolsfl.com/"
+  },
+  {
+   "name": "Pool Works",
+   "url": "https://teampoolworks.com/",
+   "city": "Lakeland",
+   "county": "polk",
+   "phone": "(863) 967-2863",
+   "services": [
+    "Pool salt system maintenance",
+    "Pool cleaning & repairs"
+   ],
+   "summary": "Lakeland pool maintenance, cleaning, and repair company with a salt systems page for Lakeland and Polk County salt pools.",
+   "source": "https://teampoolworks.com/salt-systems-lakeland/"
+  },
+  {
+   "name": "Richard's Pool Service",
+   "url": "https://www.richardspoolservicefl.com/",
+   "city": "Lakeland",
+   "county": "polk",
+   "services": [
+    "Weekly pool service",
+    "Saltwater conversion",
+    "Salt cell installation"
+   ],
+   "summary": "Family-owned Lakeland pool service since 1979 serving Lakeland, Winter Haven, Bartow, Auburndale, and Polk County; lists saltwater conversion and salt cell installation.",
+   "source": "https://www.richardspoolservicefl.com/"
+  },
+  {
+   "name": "Central Florida Pool & Spa",
+   "url": "https://centralfloridapoolandspa.com/",
+   "city": "Davenport",
+   "county": "polk",
+   "phone": "863-353-6873",
+   "license": "CPC1459125",
+   "services": [
+    "Salt system installation (Pentair IntelliChlor, Hayward AquaRite)",
+    "Pool service & repair"
+   ],
+   "summary": "Davenport pool service and repair company with a Central Florida salt system installation page covering Pentair IntelliChlor and Hayward AquaRite.",
+   "source": "https://centralfloridapoolandspa.com/pool-salt-system-installation"
+  },
+  {
+   "name": "Southern Sun Pool Service",
+   "url": "https://www.southernsunpoolservice.com/",
+   "city": "Polk County",
+   "county": "polk",
+   "services": [
+    "Weekly pool cleaning",
+    "Salt cell cleaning (as needed)"
+   ],
+   "summary": "Family-owned weekly pool cleaning and chemical care for Polk County homeowners; lists salt cell cleaning as needed among services.",
+   "source": "https://www.southernsunpoolservice.com/"
+  },
+  {
+   "name": "Clean & Clear Pools",
+   "url": "https://cleanandclearpoolsfl.com/",
+   "city": "Jacksonville",
+   "county": "duval",
+   "phone": "(904) 626-6215",
+   "services": [
+    "Weekly pool service",
+    "Salt cell repair",
+    "Salt water conversion guidance"
+   ],
+   "summary": "Jacksonville weekly pool service and repair across Duval, Clay, and St. Johns counties; repairs salt cells in-house and publishes a Jacksonville salt water conversion cost guide.",
+   "source": "https://cleanandclearpoolsfl.com/"
+  },
+  {
+   "name": "Sharkey Pools",
+   "url": "https://sharkeypools.com/",
+   "city": "Jacksonville Beach",
+   "county": "duval",
+   "phone": "(904) 638-6045",
+   "services": [
+    "Saltwater pool service",
+    "Salt cell checks & cleaning"
+   ],
+   "summary": "Jacksonville Beach pool service serving the beaches, Ponte Vedra Beach, and Nocatee, with a saltwater pool service section covering salt cell checks and cleaning.",
+   "source": "https://sharkeypools.com/pool-services/"
+  },
+  {
+   "name": "JAX Pool Care",
+   "url": "https://jaxpoolcare.com/",
+   "city": "Jacksonville",
+   "county": "duval",
+   "phone": "(904) 706-3170",
+   "services": [
+    "Pool repair (salt cells)",
+    "Salt chlorine generator installation"
+   ],
+   "summary": "Jacksonville pool service for Duval County and Northeast Florida; repairs salt cells and installs salt chlorine generators.",
+   "source": "https://jaxpoolcare.com/"
+  },
+  {
+   "name": "JOMO Pool Service",
+   "url": "https://www.jomopoolservice.com/",
+   "city": "Jacksonville",
+   "county": "duval",
+   "services": [
+    "Pool cleaning",
+    "Salt cell cleaning (SaltyJOMO plan)"
+   ],
+   "summary": "Jacksonville pool cleaning service serving the beaches, Ponte Vedra, and Nocatee; its SaltyJOMO service tier includes salt cell cleaning.",
+   "source": "https://www.jomopoolservice.com/pool-cleaning-services/saltyjomo"
+  },
+  {
+   "name": "Eagle Pools",
+   "url": "https://eaglepoolservice.com/",
+   "city": "Boca Raton",
+   "county": "palm-beach",
+   "services": [
+    "Saltwater pool system service",
+    "Pool maintenance"
+   ],
+   "summary": "Boca Raton pool company serving South Florida since 2010, with a saltwater pool system service page for upgrading from chlorine or new pools.",
+   "source": "https://eaglepoolservice.com/services/pool-salt-water-system/"
+  },
+  {
+   "name": "Get Wet Pools",
+   "url": "https://www.getwetpoolspalmbeach.com/",
+   "city": "Jupiter",
+   "county": "palm-beach",
+   "license": "CPC1460841",
+   "services": [
+    "Weekly pool service",
+    "Salt cell cleaning"
+   ],
+   "summary": "Family-run Jupiter pool service and repair company serving northern Palm Beach County; includes salt cell cleaning as needed in its monthly service.",
+   "source": "https://www.getwetpoolspalmbeach.com/"
+  },
+  {
+   "name": "1st Class Pools of Broward",
+   "url": "https://www.1stclasspoolsofbroward.com/",
+   "city": "Broward County",
+   "county": "broward",
+   "services": [
+    "Salt water chlorinator installation",
+    "Salt water conversions",
+    "Pool service"
+   ],
+   "summary": "Broward County pool service, repair, and installation company with a salt water chlorinators page covering salt system installation and repair.",
+   "source": "https://www.1stclasspoolsofbroward.com/salt-water-pool-systems"
+  },
+  {
+   "name": "Sublime Pools & Spa",
+   "url": "https://sublimepools.net/",
+   "city": "Broward County",
+   "county": "broward",
+   "phone": "(754) 260-7193",
+   "services": [
+    "Pool renovation & resurfacing",
+    "Salt chlorine generator guidance"
+   ],
+   "summary": "South Florida pool renovation, resurfacing, cleaning, and repair company working in Broward and Palm Beach counties; its Broward team discusses salt chlorine generator installation.",
+   "source": "https://sublimepools.net/blog/what-is-a-salt-chlorine-generator-and-are-they-worth-it/"
+  },
+  {
+   "name": "Pool Vice",
+   "url": "https://poolvice.com/",
+   "city": "Fort Lauderdale",
+   "county": "broward",
+   "phone": "(954) 305-5734",
+   "services": [
+    "Weekly cleaning",
+    "Salt system care"
+   ],
+   "summary": "Fort Lauderdale pool service handling weekly cleaning, water chemistry, salt system care, and equipment checks.",
+   "source": "https://poolvice.com/locations/fort-lauderdale"
+  },
+  {
+   "name": "DG Pool Supply and Service",
+   "url": "https://dgpoolsupplyandservice.com/",
+   "city": "Miami (Kendall)",
+   "county": "miami-dade",
+   "services": [
+    "Salt system installation",
+    "Pool supply store"
+   ],
+   "summary": "Miami pool supply store and service company in Kendall that installs salt systems for Miami, Kendall, and Miami-Dade.",
+   "source": "https://dgpoolsupplyandservice.com/salt-system-installation-miami/"
+  },
+  {
+   "name": "M&M Pool and Spa",
+   "url": "https://mmpoolspaservicescorp.com/",
+   "city": "Miami",
+   "county": "miami-dade",
+   "phone": "(786) 972-8875",
+   "services": [
+    "Saltwater pool cleaning",
+    "Pool cleaning"
+   ],
+   "summary": "Miami pool and spa service offering saltwater pool cleaning in Miami-Dade, South Florida, and the Keys.",
+   "source": "https://mmpoolspaservicescorp.com/services/pool-cleaning-services-miami-dade/saltwater-pool-cleaning-miami-dade/"
+  },
+  {
+   "name": "DB Pool and Spa",
+   "url": "https://dbpoolandspa.com/",
+   "city": "Miami",
+   "county": "miami-dade",
+   "phone": "(786) 505-6748",
+   "license": "CPC1459567",
+   "services": [
+    "Salt system installation & service",
+    "Pool construction & renovation"
+   ],
+   "summary": "Licensed pool construction, renovation, and repair company serving Miami-Dade and Broward with salt system installation and service.",
+   "source": "https://dbpoolandspa.com/saltwater-pool-system-installation-cost/"
+  },
+  {
+   "name": "Liquid Concepts",
+   "url": "https://liquidconceptsfl.com/",
+   "city": "Fort Myers",
+   "county": "lee",
+   "license": "Licensed pool contractor (per its site)",
+   "services": [
+    "Saltwater pool conversion",
+    "Salt system installation"
+   ],
+   "summary": "Family-owned licensed pool contractor with 16+ years in Southwest Florida, offering saltwater pool conversion and system installation in Fort Myers.",
+   "source": "https://liquidconceptsfl.com/salt-water-conversion/"
+  },
+  {
+   "name": "Platinum Pools",
+   "url": "https://platinumpoolswfl.com/",
+   "city": "Cape Coral",
+   "county": "lee",
+   "services": [
+    "Weekly pool service",
+    "Salt system service"
+   ],
+   "summary": "Weekly pool service for Cape Coral and Babcock Ranch offering specialized salt system service and maintenance for salt-chlorinated pools.",
+   "source": "https://platinumpoolswfl.com/"
+  },
+  {
+   "name": "Stahlman Pool Company",
+   "url": "http://stahlmanpool.com/",
+   "city": "Naples",
+   "county": "collier",
+   "phone": "(239) 774-2230",
+   "services": [
+    "Salt systems",
+    "Pool equipment"
+   ],
+   "summary": "Naples pool company with a salt systems page covering chlorine generators and salt system equipment.",
+   "source": "http://stahlmanpool.com/pool-equipment/salt-systems/"
+  },
+  {
+   "name": "Naples Pool Service",
+   "url": "https://naplespool.com/",
+   "city": "Naples",
+   "county": "collier",
+   "phone": "(239) 597-7114",
+   "services": [
+    "Salt system repair",
+    "Salt system installation"
+   ],
+   "summary": "Naples pool repair and installation company offering salt system repair and installation for Naples, North Naples, Bonita Springs, Marco Island, and Estero.",
+   "source": "https://naplespool.com/repair-installation/salt-system-repair-and-installation/"
+  },
+  {
+   "name": "BELOMA Pools",
+   "url": "https://www.belomapools.com/",
+   "city": "Naples",
+   "county": "collier",
+   "phone": "(239) 544-8138",
+   "services": [
+    "Weekly maintenance",
+    "Salt systems",
+    "Hurricane prep"
+   ],
+   "summary": "Family-owned Naples pool service and repair company serving Naples, Bonita Springs, and Estero; lists salt systems and hurricane prep among services.",
+   "source": "https://www.belomapools.com/"
+  },
+  {
+   "name": "Integrity Pools of Brevard",
+   "url": "https://www.integritypoolsofbrevard.com/",
+   "city": "Satellite Beach",
+   "county": "brevard",
+   "services": [
+    "Salt system installation",
+    "Saltwater conversion",
+    "Salt system repair"
+   ],
+   "summary": "Locally owned Brevard County pool company in Satellite Beach that installs and services salt chlorine generator systems and converts pools to saltwater.",
+   "source": "https://www.integritypoolsofbrevard.com/saltwater-systems"
+  },
+  {
+   "name": "Aqua Fresh Pool Service",
+   "url": "https://www.aquafreshpoolservice.com/",
+   "city": "Melbourne",
+   "county": "brevard",
+   "phone": "321-863-5759",
+   "services": [
+    "Pool service",
+    "Repair",
+    "Salt systems"
+   ],
+   "summary": "Veteran-owned, family-operated Melbourne pool service offering pool service, repair, and salt systems in Brevard County.",
+   "source": "https://www.aquafreshpoolservice.com/"
+  },
+  {
+   "name": "Salty Crew Pools & Coatings",
+   "url": "https://www.saltycrewllc.com/",
+   "city": "Brevard County",
+   "county": "brevard",
+   "phone": "(321) 451-1954",
+   "services": [
+    "Pool service & repair",
+    "Salt pool service",
+    "Epoxy floors"
+   ],
+   "summary": "Family-owned Brevard County pool service and epoxy floor company that services both salt and chlorine pools.",
+   "source": "https://www.saltycrewllc.com/"
+  },
+  {
+   "name": "The Pool Butler of Daytona Beach",
+   "url": "https://daytonapoolservice.com/",
+   "city": "Port Orange",
+   "county": "volusia",
+   "phone": "(386) 682-2234",
+   "services": [
+    "Saltwater pool cleaning & maintenance",
+    "Equipment repair & installation"
+   ],
+   "summary": "Port Orange pool cleaning service for Volusia County with a saltwater pool cleaning and maintenance offering.",
+   "source": "https://daytonapoolservice.com/pool-cleaning-service/"
+  },
+  {
+   "name": "Sharkbite Pools of Port Charlotte",
+   "url": "https://sharkbitepools.com/",
+   "city": "Port Charlotte",
+   "county": "charlotte",
+   "phone": "(941) 500-3009",
+   "license": "CPC1460047",
+   "services": [
+    "Saltwater conversions",
+    "Weekly pool service",
+    "Quarterly salt cell cleaning"
+   ],
+   "summary": "Family-owned Port Charlotte pool service and repair company serving Port Charlotte, North Port, Englewood, Rotonda West, and Punta Gorda; offers saltwater conversions and salt cell cleaning.",
+   "source": "https://sharkbitepools.com/"
+  },
+  {
+   "name": "Pool Gnomes",
+   "url": "https://www.poolgnomesfl.com/",
+   "city": "St. Augustine",
+   "county": "st-johns",
+   "phone": "904-707-3796",
+   "services": [
+    "Saltwater pool maintenance",
+    "Salt & chlorine pool service"
+   ],
+   "summary": "St. Johns and St. Augustine pool service that describes itself as salt system specialists, maintaining salt generators and salt levels.",
+   "source": "https://www.poolgnomesfl.com/services"
+  },
+  {
+   "name": "Elite Pool Service",
+   "url": "https://elitepoolservice.co/",
+   "city": "Fleming Island area",
+   "county": "clay",
+   "services": [
+    "Weekly pool service",
+    "Salt cell inspections & maintenance"
+   ],
+   "summary": "Family-owned Clay County pool cleaning company serving Fleming Island, Orange Park, and Middleburg; includes salt cell inspections and maintenance.",
+   "source": "https://elitepoolservice.co/"
+  },
+  {
+   "name": "Port St Lucie Pool Builders Co",
+   "url": "https://www.stluciepoolinstallers.com/",
+   "city": "Port St. Lucie",
+   "county": "st-lucie",
+   "services": [
+    "Salt system installation",
+    "Fiberglass pool installation"
+   ],
+   "summary": "Port St. Lucie pool builder whose technicians install and help with saltwater systems.",
+   "source": "https://www.stluciepoolinstallers.com/Salt-Systems"
+  },
+  {
+   "name": "CoastLife Pools",
+   "url": "https://coastlifepools.com/",
+   "city": "Stuart",
+   "county": "martin",
+   "phone": "(772) 266-4355",
+   "license": "CPC1460347",
+   "services": [
+    "Salt pool systems",
+    "Saltwater conversions"
+   ],
+   "summary": "Stuart pool company offering salt pool systems and conversions, converted in about a day by the team that services salt pools weekly.",
+   "source": "https://coastlifepools.com/services/salt-pool-systems/"
+  },
+  {
+   "name": "Aino Pools & Spas",
+   "url": "https://ainopoolsandspas.com/",
+   "city": "Spring Hill",
+   "county": "hernando",
+   "phone": "(352) 618-2839",
+   "services": [
+    "Saltwater pool service & maintenance",
+    "Salt cell cleaning"
+   ],
+   "summary": "Spring Hill pool and spa care for Hernando and Pasco counties with a saltwater pool service covering salt cell cleaning, salt levels, and chemistry.",
+   "source": "https://ainopoolsandspas.com/services/"
+  },
+  {
+   "name": "Knockout Pool & Spa Care",
+   "url": "https://knockoutpoolspa.com/",
+   "city": "Spring Hill",
+   "county": "hernando",
+   "phone": "(352) 773-0088",
+   "services": [
+    "Salt conversions",
+    "Salt cell cleaning, service & replacement"
+   ],
+   "summary": "Pool and spa repair across Spring Hill, Brooksville, Weeki Wachee, and Hernando County; offers salt conversions plus salt cell cleaning, service, and replacement.",
+   "source": "https://knockoutpoolspa.com/services/"
+  },
+  {
+   "name": "Primavera Pools",
+   "url": "https://www.primaverapools.com/",
+   "city": "Spring Hill",
+   "county": "hernando",
+   "phone": "(352) 584-0256",
+   "services": [
+    "Weekly pool cleaning",
+    "Saltwater system repair"
+   ],
+   "summary": "Family-owned Spring Hill pool service throughout Hernando County; repairs saltwater systems along with pumps, filters, and heaters.",
+   "source": "https://www.primaverapools.com/"
+  },
+  {
+   "name": "Trident Pool Solutions",
+   "url": "https://tridentpoolsolutions.com/",
+   "city": "Belleview",
+   "county": "marion",
+   "phone": "(352) 566-1585",
+   "services": [
+    "Salt system installation",
+    "Equipment upgrades"
+   ],
+   "summary": "Belleview pool company offering salt system installation for The Villages, Ocala, Belleview, and Marion County.",
+   "source": "https://tridentpoolsolutions.com/equipment-upgrades/salt-systems/"
+  },
+  {
+   "name": "Tallahassee Pool Tech",
+   "url": "https://www.tallahassee-pool-service.com/",
+   "city": "Tallahassee",
+   "county": "leon",
+   "services": [
+    "Salt system repair & installation",
+    "Salt water conversions"
+   ],
+   "summary": "Tallahassee pool service that repairs, replaces, and installs salt systems and offers salt water conversions.",
+   "source": "https://www.tallahassee-pool-service.com/tallahassee-pool-services/"
+  },
+  {
+   "name": "Puddle Pool Services",
+   "url": "https://puddlepools.com/",
+   "city": "Clermont",
+   "county": "lake",
+   "phone": "321-616-8138",
+   "services": [
+    "Pool maintenance",
+    "Salt cell cleaning & diagnostic checks"
+   ],
+   "summary": "Clermont pool maintenance company listing salt cell cleaning and diagnostic checks among its services.",
+   "source": "https://puddlepools.com/clermont-pool-maintenance-services/"
+  }
+ ]
+}

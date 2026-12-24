@@ -1,0 +1,11 @@
+_research/
+__pycache__/
+*.pyc
+.DS_Store
+tmp/
+*.tmp
+*.bak
+*~
+*.swp
+*.log
+.env
