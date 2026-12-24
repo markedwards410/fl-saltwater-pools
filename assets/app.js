@@ -79,7 +79,7 @@
         pick=largest;
       }
       var q=encodeURIComponent(sys.name.split(" (")[0]+" "+pick.m+" salt cell");
-      html+='<div class="links-row"><a class="btn btn-outline btn-sm" href="'+sys.spec+'" target="_blank" rel="noopener noreferrer">'+esc(sys.specLabel)+'</a><a class="btn btn-primary btn-sm" href="https://www.amazon.com/s?k='+q+'" target="_blank" rel="noopener noreferrer">Search retailers for '+esc(pick.m)+'</a></div>';
+      html+='<div class="links-row"><a class="btn btn-outline btn-sm" href="'+sys.spec+'" target="_blank" rel="noopener noreferrer">'+esc(sys.specLabel)+'</a><a class="btn btn-primary btn-sm" href="https://www.amazon.com/s?k='+q+'&tag=mefromdm-20" target="_blank" rel="noopener noreferrer sponsored">Check '+esc(pick.m)+' on Amazon</a></div><p class="small muted" style="margin-top:.5rem"><em>Affiliate link: As an Amazon Associate I earn from qualifying purchases, at no extra cost to you.</em></p>';
       out.innerHTML=html;
     });
   }

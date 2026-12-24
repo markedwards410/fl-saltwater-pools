@@ -568,13 +568,13 @@ def build_terms():
 def build_disclosure():
     body = legal_hero("Transparency", "Affiliate & Sponsorship Disclosure", "How Florida Saltwater Pools may be supported, explained in plain English.")
     body += f"""<section class="section"><div class="wrap prose">
-<div class="note"><strong>As of {UPDATED}:</strong> outbound links on this site are standard direct links. No affiliate links and no paid or sponsored placements are currently active. We are publishing this disclosure up front for full transparency.</div>
+<div class="note"><strong>As of {UPDATED}:</strong> <strong>As an Amazon Associate I earn from qualifying purchases.</strong> Outbound Amazon equipment links in our Salt Cell Finder and Pool Salt Calculator carry our affiliate tag and are marked clearly nearby. No paid or sponsored local directory placements are currently active.</div>
 
 <h2>Free for pool owners and businesses</h2>
 <p>The directory and tools are free for Florida pool owners, and basic listings are free for pool service, repair, and conversion companies.</p>
 
 <h2>Affiliate links</h2>
-<p>To help keep the site free, some outbound links, such as "search retailers" links in the Salt Cell Finder or links to salt cells, conversion kits, test kits, and pool equipment, may become affiliate links (for example Amazon, pool supply retailers, or manufacturer stores). If you buy through an affiliate link, we may earn a commission at no extra cost to you. In line with the U.S. Federal Trade Commission (FTC) Endorsement Guides, affiliate links will carry a clear, nearby disclosure such as: <em>"Affiliate link: we may earn a commission at no extra cost to you."</em> Buying is always your choice, and you can go directly to any retailer instead.</p>
+<p>To help keep the site free, outbound product links—such as replacement salt cell links in the Salt Cell Finder and test kit links in the Pool Salt Calculator—are affiliate links (including through the Amazon Services LLC Associates Program). <strong>As an Amazon Associate I earn from qualifying purchases.</strong> If you buy through an affiliate link, we may earn a small commission at no extra cost to you. In line with the U.S. Federal Trade Commission (FTC) Endorsement Guides, affiliate links carry a clear nearby disclosure and use <code>rel="sponsored"</code>. Buying is always your choice, and you can go directly to any retailer instead.</p>
 
 <h2>Sponsored and featured placements</h2>
 <p>We may offer paid placements to pool companies in the future. Our labeling policy:</p>
@@ -793,7 +793,7 @@ JS = r"""(function(){
         pick=largest;
       }
       var q=encodeURIComponent(sys.name.split(" (")[0]+" "+pick.m+" salt cell");
-      html+='<div class="links-row"><a class="btn btn-outline btn-sm" href="'+sys.spec+'" target="_blank" rel="noopener noreferrer">'+esc(sys.specLabel)+'</a><a class="btn btn-primary btn-sm" href="https://www.amazon.com/s?k='+q+'" target="_blank" rel="noopener noreferrer">Search retailers for '+esc(pick.m)+'</a></div>';
+      html+='<div class="links-row"><a class="btn btn-outline btn-sm" href="'+sys.spec+'" target="_blank" rel="noopener noreferrer">'+esc(sys.specLabel)+'</a><a class="btn btn-primary btn-sm" href="https://www.amazon.com/s?k='+q+'&tag=mefromdm-20" target="_blank" rel="noopener noreferrer sponsored">Check '+esc(pick.m)+' on Amazon</a></div><p class="small muted" style="margin-top:.5rem"><em>Affiliate link: As an Amazon Associate I earn from qualifying purchases, at no extra cost to you.</em></p>';
       out.innerHTML=html;
     });
   }
