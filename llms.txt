@@ -1,0 +1,52 @@
+# Florida Saltwater Pools
+
+> Florida saltwater pool tools and an independent directory of saltwater pool service and chlorine-to-salt conversion companies, with 56 listings across 26 of the 67 Florida counties.
+
+Florida Saltwater Pools is an independent informational directory and is not affiliated with or endorsed by Hayward, Pentair, Jandy, CircuPool, or the Florida Department of Business and Professional Regulation (DBPR). Listings describe what each company publicly states on its own website. Listings do not verify licenses, insurance, or reviews; always verify a contractor's license on the official Florida DBPR license search (https://www.myfloridalicense.com/wl11.asp). Calculator and estimator results are estimates, not quotes.
+
+## Key pages and tools
+
+- [Homepage](https://floridasaltwaterpools.com/): overview of the tools, guides, and county directory
+- [Pool Salt Addition Calculator](https://floridasaltwaterpools.com/#salt-calculator): pounds of salt needed to reach a target salt level from pool volume and current salt
+- [Salt Cell Replacement & Sizing Finder](https://floridasaltwaterpools.com/#cell-finder): which salt cell size fits a pool, by brand and volume
+- [Saltwater Conversion Cost Estimator](https://floridasaltwaterpools.com/#conversion-estimator): estimated cost range to convert a chlorine pool to saltwater
+- [Florida Saltwater Pool Guides](https://floridasaltwaterpools.com/guides/): pH drift, stabilizer, hurricane prep, and salt cell care
+- [Saltwater Pool Companies by County](https://floridasaltwaterpools.com/counties/): all 67 Florida county pages
+- [List Your Business Free](https://floridasaltwaterpools.com/#list-your-business): for pool pros who want to be listed
+
+## Guides
+
+- [pH Drift & Muriatic Acid in Saltwater Pools](https://floridasaltwaterpools.com/guides/#ph-drift)
+- [CYA / Stabilizer in the Florida Sun](https://floridasaltwaterpools.com/guides/#stabilizer-cya)
+- [Hurricane Prep & Post-Storm Recovery](https://floridasaltwaterpools.com/guides/#hurricane-prep)
+- [Acid-Clean vs. Replace a Salt Cell](https://floridasaltwaterpools.com/guides/#salt-cell-cleaning)
+
+## Counties with the most listings
+
+- [Pinellas County](https://floridasaltwaterpools.com/counties/pinellas/): 5 listings
+- [Duval County](https://floridasaltwaterpools.com/counties/duval/): 4 listings
+- [Polk County](https://floridasaltwaterpools.com/counties/polk/): 4 listings
+- [Brevard County](https://floridasaltwaterpools.com/counties/brevard/): 3 listings
+- [Broward County](https://floridasaltwaterpools.com/counties/broward/): 3 listings
+- [Collier County](https://floridasaltwaterpools.com/counties/collier/): 3 listings
+- [Hernando County](https://floridasaltwaterpools.com/counties/hernando/): 3 listings
+- [Hillsborough County](https://floridasaltwaterpools.com/counties/hillsborough/): 3 listings
+- [Lee County](https://floridasaltwaterpools.com/counties/lee/): 3 listings
+- [Miami-Dade County](https://floridasaltwaterpools.com/counties/miami-dade/): 3 listings
+- [Pasco County](https://floridasaltwaterpools.com/counties/pasco/): 3 listings
+- [Sarasota County](https://floridasaltwaterpools.com/counties/sarasota/): 3 listings
+
+## All 67 county pages
+
+[Alachua](https://floridasaltwaterpools.com/counties/alachua/), [Baker](https://floridasaltwaterpools.com/counties/baker/), [Bay](https://floridasaltwaterpools.com/counties/bay/), [Bradford](https://floridasaltwaterpools.com/counties/bradford/), [Brevard](https://floridasaltwaterpools.com/counties/brevard/), [Broward](https://floridasaltwaterpools.com/counties/broward/), [Calhoun](https://floridasaltwaterpools.com/counties/calhoun/), [Charlotte](https://floridasaltwaterpools.com/counties/charlotte/), [Citrus](https://floridasaltwaterpools.com/counties/citrus/), [Clay](https://floridasaltwaterpools.com/counties/clay/), [Collier](https://floridasaltwaterpools.com/counties/collier/), [Columbia](https://floridasaltwaterpools.com/counties/columbia/), [DeSoto](https://floridasaltwaterpools.com/counties/desoto/), [Dixie](https://floridasaltwaterpools.com/counties/dixie/), [Duval](https://floridasaltwaterpools.com/counties/duval/), [Escambia](https://floridasaltwaterpools.com/counties/escambia/), [Flagler](https://floridasaltwaterpools.com/counties/flagler/), [Franklin](https://floridasaltwaterpools.com/counties/franklin/), [Gadsden](https://floridasaltwaterpools.com/counties/gadsden/), [Gilchrist](https://floridasaltwaterpools.com/counties/gilchrist/), [Glades](https://floridasaltwaterpools.com/counties/glades/), [Gulf](https://floridasaltwaterpools.com/counties/gulf/), [Hamilton](https://floridasaltwaterpools.com/counties/hamilton/), [Hardee](https://floridasaltwaterpools.com/counties/hardee/), [Hendry](https://floridasaltwaterpools.com/counties/hendry/), [Hernando](https://floridasaltwaterpools.com/counties/hernando/), [Highlands](https://floridasaltwaterpools.com/counties/highlands/), [Hillsborough](https://floridasaltwaterpools.com/counties/hillsborough/), [Holmes](https://floridasaltwaterpools.com/counties/holmes/), [Indian River](https://floridasaltwaterpools.com/counties/indian-river/), [Jackson](https://floridasaltwaterpools.com/counties/jackson/), [Jefferson](https://floridasaltwaterpools.com/counties/jefferson/), [Lafayette](https://floridasaltwaterpools.com/counties/lafayette/), [Lake](https://floridasaltwaterpools.com/counties/lake/), [Lee](https://floridasaltwaterpools.com/counties/lee/), [Leon](https://floridasaltwaterpools.com/counties/leon/), [Levy](https://floridasaltwaterpools.com/counties/levy/), [Liberty](https://floridasaltwaterpools.com/counties/liberty/), [Madison](https://floridasaltwaterpools.com/counties/madison/), [Manatee](https://floridasaltwaterpools.com/counties/manatee/), [Marion](https://floridasaltwaterpools.com/counties/marion/), [Martin](https://floridasaltwaterpools.com/counties/martin/), [Miami-Dade](https://floridasaltwaterpools.com/counties/miami-dade/), [Monroe](https://floridasaltwaterpools.com/counties/monroe/), [Nassau](https://floridasaltwaterpools.com/counties/nassau/), [Okaloosa](https://floridasaltwaterpools.com/counties/okaloosa/), [Okeechobee](https://floridasaltwaterpools.com/counties/okeechobee/), [Orange](https://floridasaltwaterpools.com/counties/orange/), [Osceola](https://floridasaltwaterpools.com/counties/osceola/), [Palm Beach](https://floridasaltwaterpools.com/counties/palm-beach/), [Pasco](https://floridasaltwaterpools.com/counties/pasco/), [Pinellas](https://floridasaltwaterpools.com/counties/pinellas/), [Polk](https://floridasaltwaterpools.com/counties/polk/), [Putnam](https://floridasaltwaterpools.com/counties/putnam/), [Santa Rosa](https://floridasaltwaterpools.com/counties/santa-rosa/), [Sarasota](https://floridasaltwaterpools.com/counties/sarasota/), [Seminole](https://floridasaltwaterpools.com/counties/seminole/), [St. Johns](https://floridasaltwaterpools.com/counties/st-johns/), [St. Lucie](https://floridasaltwaterpools.com/counties/st-lucie/), [Sumter](https://floridasaltwaterpools.com/counties/sumter/), [Suwannee](https://floridasaltwaterpools.com/counties/suwannee/), [Taylor](https://floridasaltwaterpools.com/counties/taylor/), [Union](https://floridasaltwaterpools.com/counties/union/), [Volusia](https://floridasaltwaterpools.com/counties/volusia/), [Wakulla](https://floridasaltwaterpools.com/counties/wakulla/), [Walton](https://floridasaltwaterpools.com/counties/walton/), [Washington](https://floridasaltwaterpools.com/counties/washington/)
+
+## Legal
+
+- [Privacy Policy](https://floridasaltwaterpools.com/privacy/)
+- [Terms of Use & Disclaimer](https://floridasaltwaterpools.com/terms/)
+- [Affiliate & Sponsorship Disclosure](https://floridasaltwaterpools.com/disclosure/)
+
+## Contact
+
+- Email: hello@floridasaltwaterpools.com
+- Sitemap: https://floridasaltwaterpools.com/sitemap.xml
