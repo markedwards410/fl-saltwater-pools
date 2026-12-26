@@ -494,6 +494,81 @@ CONVERSION = """
 </div></section>"""
 
 
+# ---- Request Free Local Quotes form (FormSubmit -> {CONTACT}) ----
+QUOTE_SERVICES = [
+    'Weekly saltwater pool service',
+    'Salt cell repair or replacement',
+    'Chlorine-to-saltwater conversion',
+    'Water chemistry / troubleshooting',
+    'Other saltwater pool project',
+]
+QUOTE_DETAILS_PLACEHOLDER = 'e.g. pool size (gallons), city, or what the problem is'
+QUOTE_SHORT = 'Saltwater Pool'
+
+
+def quote_county_options(selected=None):
+    opts = ['<option value="">Choose your Florida county&hellip;</option>']
+    for slug, n, _ in sorted(COUNTIES, key=lambda x: x[1]):
+        sel = " selected" if slug == selected else ""
+        opts.append(f'<option value="{e(n)} County"{sel}>{e(n)} County</option>')
+    return "\n        ".join(opts)
+
+
+def quote_form(slug=None, name=None, heading="h2"):
+    """Quote request form. On a county page, pass slug/name to pre-select that county."""
+    if slug:
+        subject = f"New {name} County {QUOTE_SHORT} Quote Request"
+        fid = f"quote-{slug}"
+    else:
+        subject = f"New {SITE_NAME} Quote Request"
+        fid = "quote-home"
+    services = "\n        ".join(f'<option value="{e(sv)}">{e(sv)}</option>' for sv in QUOTE_SERVICES)
+    where = f" in {e(name)} County" if slug else " in your Florida county"
+    return f"""<section class="section quote-section" id="quote-request"><div class="wrap">
+  <div class="quote-card">
+    <div class="quote-head"><p class="kicker">Free &middot; No obligation</p>
+    <{heading}>Request Free Local Quotes</{heading}>
+    <p>Tell us what you need and we will share your request with local Florida companies offering saltwater pool service, repair, or conversion{where}, so they can send you a quote.</p></div>
+    <form class="quote-form" action="https://formsubmit.co/{CONTACT}" method="POST">
+      <input type="hidden" name="_subject" value="{e(subject)}">
+      <input type="hidden" name="_next" value="{BASE_URL}thanks/">
+      <input type="hidden" name="_template" value="table">
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+      <div class="two">
+        <label for="{fid}-name">Your name<input type="text" id="{fid}-name" name="name" required autocomplete="name" maxlength="120"></label>
+        <label for="{fid}-contact">Email or phone<input type="text" id="{fid}-contact" name="contact" required placeholder="you@email.com or (813) 555-0199" maxlength="160"></label>
+      </div>
+      <div class="two">
+        <label for="{fid}-county">Florida County<select id="{fid}-county" name="county" required>
+        {quote_county_options(slug)}
+        </select></label>
+        <label for="{fid}-service">Service needed<select id="{fid}-service" name="service" required>
+        <option value="">Choose a service&hellip;</option>
+        {services}
+        </select></label>
+      </div>
+      <label for="{fid}-details">Short project details <span class="muted" style="font-weight:400">(optional)</span><textarea id="{fid}-details" name="details" rows="3" placeholder="{e(QUOTE_DETAILS_PLACEHOLDER)}" maxlength="2000"></textarea></label>
+      <p class="small quote-consent">By submitting, you ask us to share your request with local Florida companies serving your county so they can send you a quote. We never sell your information to data brokers. See our <a href="/privacy/">Privacy Policy</a>.</p>
+      <button type="submit" class="btn btn-primary quote-submit">Request Free Local Quotes</button>
+      <p class="small muted quote-fallback">Prefer email? Send your request directly to {CONTACT_LINK}.</p>
+    </form>
+  </div>
+</div></section>"""
+
+
+def build_thanks():
+    body = f"""<section class="page-hero"><div class="wrap">
+<p class="kicker">Quote request</p>
+<h1>Quote Request Received &mdash; Thanks!</h1>
+<p class="lead">We received your request and will match it with local pros serving your Florida county.</p>
+<p><a class="btn btn-primary" href="/">Back to {SITE_NAME}</a></p>
+<p class="small muted">Questions? Email {CONTACT_LINK}.</p>
+</div></section>"""
+    page = layout("thanks/", "Quote Request Received", f"Thank you for your quote request to {SITE_NAME}.", body)
+    return page.replace('<meta name="viewport" content="width=device-width, initial-scale=1">',
+                        '<meta name="viewport" content="width=device-width, initial-scale=1">\n<meta name="robots" content="noindex">', 1)
+
+
 def guide_cards():
     blurbs = {
         "ph-drift": "Why salt systems push pH up, how Florida's hard fill water adds to it, and how to add muriatic acid safely.",
@@ -531,6 +606,7 @@ def build_index(listings, groups):
       <a class="btn btn-light" href="#cell-finder">Salt Cell Finder</a>
       <a class="btn btn-light" href="#conversion-estimator">Conversion Estimator</a>
       <a class="btn btn-light" href="/guides/">Florida Guides</a>
+      <a class="btn btn-light" href="#quote-request">Request Free Local Quotes</a>
     </div>
   </div>
   <form class="county-jump" id="county-jump">
@@ -566,6 +642,8 @@ def build_index(listings, groups):
   </div>
   <p class="empty" id="county-empty" hidden>No county matches that name.</p>
 </div></section>
+
+{quote_form()}
 
 {list_cta()}
 """
@@ -619,6 +697,7 @@ def build_county_page(slug, name, region, items):
   {nearby}
   <p><a href="/counties/">&larr; All 67 counties</a> · <a href="/#salt-calculator">Salt calculator</a> · <a href="/#cell-finder">Salt cell finder</a> · <a href="/guides/">Florida guides</a></p>
 </div></section>
+{quote_form(slug, name, "h2")}
 {list_cta()}"""
     return layout(f"counties/{slug}/", f"{name} County Saltwater Pool Service & Conversion Companies",
                   f"Saltwater pool service, salt cell repair, and salt conversion companies in {name} County, Florida, with a link to verify Florida DBPR pool contractor licenses.", body)
@@ -708,17 +787,17 @@ def build_guides():
                   "Florida saltwater pool guides: pH drift and muriatic acid, CYA stabilizer in the Florida sun, hurricane prep and post-storm recovery, and when to acid-clean vs. replace a salt cell.", body)
 
 
-def legal_hero(kicker, title, lead):
+def legal_hero(kicker, title, lead, updated=None):
     return f"""<section class="page-hero"><div class="wrap">
 <p class="kicker">{e(kicker)}</p>
 <h1>{e(title)}</h1>
 <p class="lead">{lead}</p>
-<p class="verified">Effective / Last updated: {UPDATED}</p>
+<p class="verified">Effective / Last updated: {updated or UPDATED}</p>
 </div></section>"""
 
 
 def build_privacy():
-    body = legal_hero("Your privacy", "Privacy Policy", "What information Florida Saltwater Pools may receive and how we use it.")
+    body = legal_hero("Your privacy", "Privacy Policy", "What information Florida Saltwater Pools may receive and how we use it.", updated="December 25, 2026")
     body += f"""<section class="section"><div class="wrap prose">
 <h2>About this website</h2>
 <p>Florida Saltwater Pools (<a href="{BASE_URL}">floridasaltwaterpools.com</a>) is a static informational website. It has <strong>no user accounts, no logins, and no payment processing</strong>. The calculators run entirely in your browser; the numbers you enter are not sent to us. You can browse every page without signing up or giving us personal information.</p>
@@ -727,11 +806,15 @@ def build_privacy():
 <ul>
   <li><strong>Emails you send us.</strong> If you email {CONTACT_LINK}, we receive your email address, anything you write, and any listing details you include (such as a business name, website, location, and services). We use this only to respond and to verify, update, correct, or remove listings.</li>
   <li><strong>Basic technical logs.</strong> Our hosting provider, GitHub Pages, may automatically record basic technical information such as IP addresses, browser type, and pages requested, for security and operations, under GitHub's own privacy practices.</li>
-  <li><strong>No analytics or forms today.</strong> We do not currently use analytics trackers or online submission forms.</li>
+  <li><strong>Quote requests you submit.</strong> If you use the <strong>Request Free Local Quotes</strong> form on our homepage or a county page, we receive the name, email address or phone number, Florida county, service needed, and any project details you enter. The form is delivered through FormSubmit (<a href="https://formsubmit.co/" target="_blank" rel="noopener noreferrer">formsubmit.co</a>), a third-party form delivery service, which forwards your submission by email to our {CONTACT_LINK} inbox. FormSubmit processes the submission under its own privacy practices.</li>
+  <li><strong>No analytics.</strong> We do not currently use analytics trackers.</li>
 </ul>
 
+<h2>How we use quote requests</h2>
+<p>We use quote request information only to connect you with local Florida service providers serving your county so they can send you a quote, and to respond to you about your request. We may share the details you submitted with local companies serving your county for that purpose. We <strong>never sell</strong> your information to data brokers. You can email {CONTACT_LINK} anytime to ask us to delete your request, and we will delete it.</p>
+
 <h2>No sale of personal data (Florida Digital Bill of Rights)</h2>
-<p>We do <strong>not sell</strong> personal data, and we do <strong>not sell sensitive personal data</strong>, as those terms are used in the Florida Digital Bill of Rights, including Florida Statutes &sect; 501.715. If we add privacy-friendly analytics, forms, or advertising in the future, we will update this page to describe them.</p>
+<p>We do <strong>not sell</strong> personal data, and we do <strong>not sell sensitive personal data</strong>, as those terms are used in the Florida Digital Bill of Rights, including Florida Statutes &sect; 501.715. If we add privacy-friendly analytics or advertising in the future, we will update this page to describe them.</p>
 
 <h2>External links</h2>
 <p>This directory links to third-party websites, including pool companies, manufacturers, retailers, and the Florida DBPR. Those sites have their own privacy policies, and we are not responsible for their practices.</p>
@@ -740,7 +823,7 @@ def build_privacy():
 <p>This site is intended for adults (18 and older), such as homeowners and pool professionals. We do not knowingly collect personal information from children under 13 (COPPA). If you believe a child under 13 has sent us personal information, email {CONTACT_LINK} and we will delete it.</p>
 
 <h2>Corrections and deletion</h2>
-<p>You can ask us to correct or delete information you sent us, or to correct or remove a listing, at any time by emailing {CONTACT_LINK}.</p>
+<p>You can ask us to correct or delete information you sent us (including a quote request), or to correct or remove a listing, at any time by emailing {CONTACT_LINK}.</p>
 
 <h2>Changes to this policy</h2>
 <p>If we change how the site handles information, we will update this page and the date above.</p>
@@ -942,6 +1025,17 @@ fieldset.two{grid-template-columns:1fr}
 .sister-footer{margin:6px 0}
 .sister-footer a{font-weight:700}
 [hidden]{display:none!important}
+.quote-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:24px 22px;display:grid;gap:18px}
+@media(min-width:900px){.quote-card{grid-template-columns:1fr 1.5fr;padding:30px 32px}}
+.quote-form{display:grid;gap:14px}
+.quote-form input[type=text],.quote-form textarea{font:inherit;font-weight:400;padding:11px 13px;border:1.5px solid #b9cbc9;border-radius:10px;background:#fff;color:var(--ink);width:100%;min-height:44px}
+.quote-form textarea{resize:vertical;min-height:90px}
+.quote-form .two{display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:640px){.quote-form .two{grid-template-columns:1fr 1fr}}
+.quote-consent{margin:0;color:var(--muted)}
+.quote-submit{justify-self:start}
+.quote-fallback{margin:0}
+
 """
 
 JS = r"""(function(){
@@ -1084,6 +1178,7 @@ def main():
     write("privacy/index.html", build_privacy())
     write("terms/index.html", build_terms())
     write("disclosure/index.html", build_disclosure())
+    write("thanks/index.html", build_thanks())
     write("404.html", build_404())
     write("assets/style.css", CSS)
     write("assets/app.js", JS)
