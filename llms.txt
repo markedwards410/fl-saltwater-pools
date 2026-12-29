@@ -1,6 +1,6 @@
 # Florida Saltwater Pools
 
-> Florida saltwater pool tools and an independent directory of saltwater pool service and chlorine-to-salt conversion companies, with 56 listings across 26 of the 67 Florida counties.
+> Florida saltwater pool tools and an independent directory of saltwater pool service and chlorine-to-salt conversion companies, with 165 listings across 35 of the 67 Florida counties.
 
 Florida Saltwater Pools is an independent informational directory and is not affiliated with or endorsed by Hayward, Pentair, Jandy, CircuPool, or the Florida Department of Business and Professional Regulation (DBPR). Listings describe what each company publicly states on its own website. Listings do not verify licenses, insurance, or reviews; always verify a contractor's license on the official Florida DBPR license search (https://www.myfloridalicense.com/wl11.asp). Calculator and estimator results are estimates, not quotes.
 
@@ -23,18 +23,18 @@ Florida Saltwater Pools is an independent informational directory and is not aff
 
 ## Counties with the most listings
 
-- [Pinellas County](https://floridasaltwaterpools.com/counties/pinellas/): 5 listings
-- [Duval County](https://floridasaltwaterpools.com/counties/duval/): 4 listings
-- [Polk County](https://floridasaltwaterpools.com/counties/polk/): 4 listings
-- [Brevard County](https://floridasaltwaterpools.com/counties/brevard/): 3 listings
-- [Broward County](https://floridasaltwaterpools.com/counties/broward/): 3 listings
-- [Collier County](https://floridasaltwaterpools.com/counties/collier/): 3 listings
-- [Hernando County](https://floridasaltwaterpools.com/counties/hernando/): 3 listings
-- [Hillsborough County](https://floridasaltwaterpools.com/counties/hillsborough/): 3 listings
-- [Lee County](https://floridasaltwaterpools.com/counties/lee/): 3 listings
-- [Miami-Dade County](https://floridasaltwaterpools.com/counties/miami-dade/): 3 listings
-- [Pasco County](https://floridasaltwaterpools.com/counties/pasco/): 3 listings
-- [Sarasota County](https://floridasaltwaterpools.com/counties/sarasota/): 3 listings
+- [Palm Beach County](https://floridasaltwaterpools.com/counties/palm-beach/): 15 listings
+- [Pinellas County](https://floridasaltwaterpools.com/counties/pinellas/): 12 listings
+- [Lee County](https://floridasaltwaterpools.com/counties/lee/): 11 listings
+- [Sarasota County](https://floridasaltwaterpools.com/counties/sarasota/): 10 listings
+- [Broward County](https://floridasaltwaterpools.com/counties/broward/): 8 listings
+- [Duval County](https://floridasaltwaterpools.com/counties/duval/): 8 listings
+- [Miami-Dade County](https://floridasaltwaterpools.com/counties/miami-dade/): 7 listings
+- [Orange County](https://floridasaltwaterpools.com/counties/orange/): 7 listings
+- [Collier County](https://floridasaltwaterpools.com/counties/collier/): 6 listings
+- [Manatee County](https://floridasaltwaterpools.com/counties/manatee/): 6 listings
+- [Brevard County](https://floridasaltwaterpools.com/counties/brevard/): 5 listings
+- [Charlotte County](https://floridasaltwaterpools.com/counties/charlotte/): 5 listings
 
 ## All 67 county pages
 
